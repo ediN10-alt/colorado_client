@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.colorado.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameRendererMixin", "MouseMixin", "SimpleOptionAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

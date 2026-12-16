@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "colorado",
+  "version": "1.0.0",
+  "name": "Colorado Client",
+  "environment": "client",
+  "entrypoints": { "client": ["de.colorado.client.ColoradoClient"] },
+  "mixins": ["colorado.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
